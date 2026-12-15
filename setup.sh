@@ -3,7 +3,7 @@
 #   ./setup.sh                          стенд на 8090, база на 5490
 #   PORT=8091 DB_PORT=5491 ./setup.sh   другие порты
 # Ставит только то, чего нет: Java 17, Node.js 22.12+, pnpm, Python 3.9+ с pytest и requests.
-# macOS — через Homebrew (если его нет, ставит и его). Linux — Ubuntu или Debian, через apt, нужен sudo; на Linux скрипт не проверен.
+# macOS — через Homebrew (если его нет, ставит и его). Linux — Ubuntu 22.04+ или Debian 12, через apt, нужен sudo; на Linux скрипт не проверен.
 # pnpm 10.20.0 — через npm, как закреплено в frontend/package.json.
 # Агента (Claude Code или Codex) не ставит: для него нужен аккаунт.
 set -euo pipefail
