@@ -43,7 +43,10 @@ command -v curl >/dev/null || missing+=(curl)
 
 case "$(uname -s)" in
   Darwin)
-    if [ ${#missing[@]} -gt 0 ]; then
+    # Homebrew нужен, только если не хватает чего-то кроме pnpm: pnpm ставится через npm
+    need_brew=0
+    for m in ${missing[@]+"${missing[@]}"}; do case "$m" in java17|node|python|git) need_brew=1 ;; *) ;; esac; done
+    if [ "$need_brew" = 1 ]; then
       if ! command -v brew >/dev/null; then
         for b in /opt/homebrew/bin/brew /usr/local/bin/brew; do [ -x "$b" ] && eval "$("$b" shellenv)" && break; done
       fi
@@ -73,6 +76,8 @@ case "$(uname -s)" in
         say "Ставлю через Homebrew: ${pkgs[*]}"
         brew install "${pkgs[@]}"
       fi
+    fi
+    if [ ${#missing[@]} -gt 0 ]; then
       if ! have_pnpm; then
         say "Ставлю pnpm 10 через npm"
         npm install -g pnpm@10.20.0
