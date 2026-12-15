@@ -138,11 +138,11 @@ port="${PORT:-8090}"
 say "Готово"
 echo "Реестр: http://localhost:$port"
 echo "Swagger: http://localhost:$port/swagger-ui"
-agents=()
-command -v claude >/dev/null && agents+=("Claude Code")
-command -v codex  >/dev/null && agents+=("Codex")
-if [ ${#agents[@]} -gt 0 ]; then
-  echo "Агент: ${agents[*]} — откройте его в этой папке."
+agents=""
+command -v claude >/dev/null && agents="Claude Code"
+command -v codex  >/dev/null && agents="${agents:+$agents и }Codex"
+if [ -n "$agents" ]; then
+  echo "Агент: $agents — откройте его в этой папке."
 else
   echo "Агента не нашёл: Claude Code или Codex ставятся отдельно, нужен аккаунт. Без агента на воркшопе можно смотреть экран ведущего."
 fi
