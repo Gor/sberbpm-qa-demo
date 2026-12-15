@@ -1,0 +1,39 @@
+server:
+  address: 127.0.0.1
+  port: ${PORT:8090}
+
+app:
+  db:
+    port: ${DB_PORT:5490}
+
+spring:
+  application:
+    name: object-service
+  main:
+    banner-mode: off
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  jackson:
+    default-property-inclusion: non_null
+  web:
+    resources:
+      static-locations: file:${FRONTEND_DIST:../frontend/dist}/
+
+springdoc:
+  default-produces-media-type: application/json
+  override-with-generic-response: false
+  swagger-ui:
+    path: /swagger-ui
+    try-it-out-enabled: true
+    display-request-duration: true
+
+logging:
+  pattern:
+    console: "%msg%n"
+  level:
+    root: WARN
+    ru.demo.sberbpm: INFO
+    ru.demo.sberbpm.object.ObjectServiceApplication: WARN
+    org.springdoc: ERROR

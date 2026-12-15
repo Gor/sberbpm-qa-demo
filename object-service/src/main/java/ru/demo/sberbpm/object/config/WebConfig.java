@@ -1,0 +1,16 @@
+package ru.demo.sberbpm.object.config;
+
+import org.springframework.context.annotation.Configuration;
+import org.springframework.web.servlet.config.annotation.ViewControllerRegistry;
+import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
+
+/** Маршруты одностраничного фронтенда отдают его index.html; сами файлы раздаёт Spring из FRONTEND_DIST. */
+@Configuration
+public class WebConfig implements WebMvcConfigurer {
+
+    @Override
+    public void addViewControllers(ViewControllerRegistry registry) {
+        registry.addViewController("/").setViewName("forward:/index.html");
+        registry.addViewController("/objects/{id}").setViewName("forward:/index.html");
+    }
+}

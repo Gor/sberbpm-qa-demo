@@ -1,0 +1,39 @@
+.header {
+  background: #fff;
+  border-bottom: 1px solid #dde2e9;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 1392px;
+  height: 52px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  color: #1f2933;
+}
+
+.brand:hover {
+  color: #1f2933;
+  text-decoration: none;
+}
+
+.badge {
+  font-size: 14px;
+  margin-inline-end: 24px;
+}
+
+.menu {
+  flex: 1;
+  min-width: 0;
+  border-bottom: none;
+  line-height: 50px;
+  background: transparent;
+}

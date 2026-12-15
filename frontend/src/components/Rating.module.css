@@ -1,0 +1,13 @@
+.rating,
+.mine {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #5b6773;
+  font-variant-numeric: tabular-nums;
+}
+
+.mine {
+  color: #1d5fc4;
+  font-weight: 600;
+}

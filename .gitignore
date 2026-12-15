@@ -1,0 +1,20 @@
+# Сборка и зависимости
+target/
+node_modules/
+frontend/dist/
+
+# Локальное
+.env
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Python и стенд показа
+.venv/
+/demo/
+.pytest_cache/
+__pycache__/
+
+# Рабочие папки скиллов
+.superpowers/

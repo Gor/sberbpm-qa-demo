@@ -1,0 +1,49 @@
+.back {
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.code {
+  color: #5b6773;
+  font-size: 16px;
+}
+
+.title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.panel {
+  padding: 16px 20px;
+  background: #fff;
+  border: 1px solid #e3e7ed;
+  border-radius: 8px;
+}
+
+.texts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.textTitle {
+  margin: 0 0 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #5b6773;
+}
+
+.text {
+  margin: 0;
+  white-space: pre-wrap;
+}

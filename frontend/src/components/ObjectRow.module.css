@@ -1,0 +1,58 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 10px 16px;
+  background: #fff;
+  border: 1px solid #e3e7ed;
+  border-radius: 8px;
+}
+
+.row:hover {
+  border-color: #b9c9e3;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  display: flex;
+}
+
+.link {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  min-width: 0;
+}
+
+.code {
+  flex: none;
+  font-size: 14px;
+  color: #5b6773;
+  font-variant-numeric: tabular-nums;
+}
+
+.name {
+  font-size: 15px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-top: 2px;
+  color: #5b6773;
+}
+
+.status {
+  flex: none;
+  width: 140px;
+  text-align: right;
+}
